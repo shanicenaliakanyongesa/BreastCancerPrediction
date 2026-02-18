@@ -4,11 +4,7 @@
 
 ![Image](https://www.researchgate.net/profile/Anthony-Conley/publication/282862344/figure/fig1/AS%3A284909643677696%401444939160098/Histologic-illustration-of-benign-and-malignant-SFT-A-Benign-SFT-The-tumor-shows-a_Q320.jpg)
 
-![Image](https://www.researchgate.net/profile/51827324/figure/fig6/AS%3A340620917919768%401458221763704/a-Bright-field-images-of-histology-specimens-from-breast-tissue-biopsies-of-a-normal.png)
 
-![Image](https://www.researchgate.net/profile/266570776/figure/fig5/AS%3A272606565761088%401442005878556/Core-needle-biopsy-of-left-breast-tumor-Microscopic-findings-of-the-specimen-showed.png)
-
-![Image](https://www.researchgate.net/profile/260129092/figure/fig16/AS%3A214330588045359%401428111802556/Representative-conventional-images-of-breast-biopsies-and-structure-derived-optical.png)
 
 ## Breast Cancer Wisconsin Diagnostic Dataset
 
