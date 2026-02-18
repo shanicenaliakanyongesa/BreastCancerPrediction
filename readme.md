@@ -2,7 +2,7 @@
 
 ![Image](https://miro.medium.com/v2/resize%3Afit%3A1400/1%2AeAVxnsIBV8O2J0q3DijaiA.jpeg)
 
-![Image](https://www.researchgate.net/profile/Anthony-Conley/publication/282862344/figure/fig1/AS%3A284909643677696%401444939160098/Histologic-illustration-of-benign-and-malignant-SFT-A-Benign-SFT-The-tumor-shows-a_Q320.jpg)
+
 
 
 
